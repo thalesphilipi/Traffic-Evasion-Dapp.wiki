@@ -1,0 +1,1 @@
+could you give me an idea of how to install/deploy the project ?
